@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor LMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instructor Management System</h1>
+        <p>Learning Management System</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add New Instructor</h2>
+
+            <form id="instructorForm">
+                <input type="text" id="instructorId" placeholder="Instructor ID" required>
+                <input type="text" id="firstName" placeholder="First Name" required>
+                <input type="text" id="lastName" placeholder="Last Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="text" id="department" placeholder="Department" required>
+
+                <button type="submit">Add Instructor</button>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <h2>Instructors</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="instructorTable">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
